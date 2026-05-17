@@ -1,0 +1,8 @@
+{
+  "name": "넥스트 워크숍 그림판 (Next Workshop Board)",
+  "description": "기업 교육 및 워크숍을 위한 실시간 협업 화이트보드 솔루션입니다. 자유 드로잉, 도형, 스티커 메모 기능을 지원합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
